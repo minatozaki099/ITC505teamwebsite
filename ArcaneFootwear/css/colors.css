@@ -1,0 +1,27 @@
+:root {
+  --bg-body: #f3f4f8;
+  --bg-surface: #ffffff;
+  --bg-soft: #f9fafb;
+
+  --nav-bg: rgba(255, 255, 255, 0.9);
+  --nav-border: rgba(148, 163, 184, 0.35);
+  --nav-shadow: 0 20px 60px rgba(15, 23, 42, 0.18);
+
+  --card-bg: #ffffff;
+  --card-border: rgba(226, 232, 240, 0.9);
+  --card-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+
+  --accent: #2563eb;
+  --accent-soft: #dbeafe;
+  --accent-strong: #1d4ed8;
+
+  --text-main: #0f172a;
+  --text-muted: #6b7280;
+  --text-soft: #9ca3af;
+
+  --danger: #ef4444;
+
+  --radius-hero: 28px;
+  --radius-card: 22px;
+  --radius-pill: 999px;
+}
